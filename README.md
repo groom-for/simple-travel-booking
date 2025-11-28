@@ -19,3 +19,10 @@ npm run dev
 - `src/data/flights.js`: 국가/항공편, 옵션 데이터
 - `src/utils/calculateTotalPrice.js`: 기본 요금 + 옵션 요금 합산 함수
 - 스타일은 `src/App.css`, `src/index.css`에서 관리하며 8px 단위 여백과 이미지 라운딩 규칙을 맞췄습니다.
+
+
+### preview 
+![preview](./preview1.png)
+![preview](./preview2.png)
+![preview](./preview3.png)
+![preview](./preview4.png)
