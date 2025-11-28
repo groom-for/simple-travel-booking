@@ -1,0 +1,38 @@
+:root {
+  font-family: 'Segoe UI', 'Noto Sans KR', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #1b1f24;
+  background-color: #f4f6fb;
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --card-radius: 12px;
+  --border-radius-img: 6px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #eef2f7;
+}
+
+img,
+.picture-placeholder {
+  border-radius: var(--border-radius-img);
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+input,
+button,
+textarea {
+  border-radius: 8px;
+}
