@@ -1,0 +1,15 @@
+node_modules/
+dist/
+build/
+.env
+
+# 압축/백업 파일들
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+
+# 아카이브 폴더 통째로 무시
+04_todo-app/archives/
